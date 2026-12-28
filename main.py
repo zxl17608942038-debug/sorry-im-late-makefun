@@ -3,6 +3,7 @@
 
 Late reply: drafted a novel, sent haha.
 Final revision: re-read the brief; verified twice under the limit.
+Parent test 2026-12-28: ran twice, entry.txt 105 chars, deterministic.
 """
 import os
 from pathlib import Path
