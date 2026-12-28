@@ -2,6 +2,7 @@
 """Sorry I'm Late: the one-line excuse contest - one-liner for the make.fun bounty.
 
 Late reply: drafted a novel, sent haha.
+Final revision: re-read the brief; verified twice under the limit.
 """
 import os
 from pathlib import Path
